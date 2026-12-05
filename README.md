@@ -67,7 +67,7 @@ The LEAF scenarios are in `Assets/HangSolo/Tests` and run in the preview (LEAF 3
 | `c7-next-flow-and-end-card` | 7 | Next dims the placed frame (same colour, 0.35 brightness), "2 / 3" label, Next 5.00 cm beside the outline, end card "3 frames, 4 nails, level" that fades on pinch |
 | `spec-visual-sizes-colours-hover` | visual spec | Line 0.40 cm thick and 250 cm long, 1 cm dots with 2 cm nail icons, 4 cm Next button, colours, hover highlights |
 
-All nine scenarios pass in the Lens Studio 5.23.2 preview (194 individual checks). One bug found while building was fixed and added to `c5`: close to the wall the arrow used to slip behind it; it now sits 5 cm in front of the wall.
+All nine scenarios pass in the Lens Studio 5.23.2 preview (194 individual checks). One bug found while building was fixed and added to `c5`: close to the wall the arrow used to slip behind it; when the wall is nearer than the arrow's usual distance, the arrow now moves in to sit 5 cm in front of it (40 cm from the wall, it sat 4.9 cm in front).
 
 Test note: in these tests, LEAF 3.0.0's default simulated grab collapsed the Spectacles Interaction Kit's depth stretch and pulled the frame to about 1 cm in front of the head, so the scenarios grab frames with LEAF's Direct grab instead. The Lens itself is unchanged by this.
 
