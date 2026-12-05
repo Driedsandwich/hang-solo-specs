@@ -85,7 +85,7 @@ Test note: in these tests, LEAF 3.0.0's default simulated grab collapsed the Spe
 
 - **Eye height locks at the first snap.** A hammered nail can't move, and head height shifts by centimetres as you bend or stretch. Following the head after the first frame would drift the line off the nails and break "level".
 - **Next sits beside the current frame.** The right end of a 250 cm line is about 50° to the side, far outside the glasses' view, so a fixed button there would mean a head turn on every step.
-- **A snap a mouse can reach.** In the preview, a mouse drag mostly keeps the frame at the same distance from the head (in one test the grabbed frame was still 42.7 cm from the wall when it snapped), so the Lens also snaps when the ray from the head through the frame's centre hits the wall within 5 cm of the centre mark.
+- **A snap a mouse can reach.** Reading the Interaction Kit's code, a mouse drag keeps the grabbed object at about the same distance from the head, so a frame dragged that way may never reach the wall. The Lens therefore also snaps when the ray from the head through the frame's centre hits the wall within 5 cm of the centre mark (in the test that drags the frame this way, it snapped while still 42.7 cm from the wall).
 - **Light, additive-friendly colours.** The display adds light, so dark colours read as transparent. Placed frames dim to 35 % brightness of the same amber instead of turning darker.
 
 ## Next steps on real glasses
@@ -94,7 +94,7 @@ The preview shows the logic working. Real SPECS glasses will tell us how reliabl
 
 ## Credits, licenses, and pre-existing work
 
-- Pre-existing work used as is: the Lens Studio SPECS Base Template, Spectacles Interaction Kit and UI Kit (from the template), and the LEAF package (3.0.0) with its dependency Bitmoji 3D (installed from Lens Studio's Asset Library), used under the terms that apply to Lens Studio and its packages. `Assets/HangSolo/Materials/unlit.graphShader` was created by a Lens Studio material preset.
+- Pre-existing work used as is: the Lens Studio SPECS Base Template and the packages it includes (the Spectacles Interaction Kit is used for grab and pinch), and the LEAF package (3.0.0) with its dependency Bitmoji 3D (installed from Lens Studio's Asset Library), used under the terms that apply to Lens Studio and its packages. `Assets/HangSolo/Materials/unlit.graphShader` was created by a Lens Studio material preset.
 - Planning used the `plan-lens` skill from the Devpost Learn skill pack ([challengepost/learn-specs](https://github.com/challengepost/learn-specs), MIT, copyright 2026 Devpost), at commit `5d8bc08`. The skill is not included in this repository; install it from that repository to use it.
 - Building used CLAD (`ls-clad` from [lens-studio-devs/ls-extensions](https://github.com/lens-studio-devs/ls-extensions)) and the Lens Studio MCP, with Claude Code as the coding agent.
 - Everything in `Assets/HangSolo/Scripts`, `Assets/HangSolo/Tests` and `Assets/Layout` was written for this project during the hackathon and is released under the MIT License (see `LICENSE`).
