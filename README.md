@@ -6,7 +6,7 @@ It was made for the Devpost hackathon "Learn AR with SPECS": planned with the De
 
 ## Open and run in Lens Studio
 
-1. Install Lens Studio 5.23.2 (the version the hackathon recommends).
+1. Install Lens Studio 5.23.2 (the version this project was built and tested with).
 2. Clone this repository and open `SpecsBaseTemplate.esproj` in Lens Studio. (The project keeps the name of the SPECS Base Template it started from.)
 3. Wait until TypeScript compilation succeeds. The Preview panel then shows the virtual wall (250 cm wide, about 1 m ahead), the amber eye-height line, the first centre mark, and the first virtual frame.
 
@@ -69,7 +69,7 @@ The LEAF scenarios are in `Assets/HangSolo/Tests` and run in the preview (LEAF 3
 
 All nine scenarios pass in the Lens Studio 5.23.2 preview (194 individual checks). One bug found while building was fixed and added to `c5`: close to the wall the arrow used to slip behind it; it now sits 5 cm in front of the wall.
 
-Test note: the scenarios grab frames with LEAF's Direct grab, because LEAF 3.0.0's default simulated grab collapses the Spectacles Interaction Kit's depth stretch and pulls the frame to 1 cm in front of the head. The Lens itself is unchanged by this.
+Test note: in these tests, LEAF 3.0.0's default simulated grab collapsed the Spectacles Interaction Kit's depth stretch and pulled the frame to about 1 cm in front of the head, so the scenarios grab frames with LEAF's Direct grab instead. The Lens itself is unchanged by this.
 
 ## Project structure
 
@@ -85,7 +85,7 @@ Test note: the scenarios grab frames with LEAF's Direct grab, because LEAF 3.0.0
 
 - **Eye height locks at the first snap.** A hammered nail can't move, and head height shifts by centimetres as you bend or stretch. Following the head after the first frame would drift the line off the nails and break "level".
 - **Next sits beside the current frame.** The right end of a 250 cm line is about 50° to the side, far outside the glasses' view, so a fixed button there would mean a head turn on every step.
-- **A snap a mouse can reach.** In the preview a mouse grab keeps the frame at a fixed distance from the head, so the Lens also snaps when the ray from the head through the frame's centre hits the wall within 5 cm of the centre mark.
+- **A snap a mouse can reach.** In the preview, a mouse drag mostly keeps the frame at the same distance from the head (in one test the grabbed frame was still 42.7 cm from the wall when it snapped), so the Lens also snaps when the ray from the head through the frame's centre hits the wall within 5 cm of the centre mark.
 - **Light, additive-friendly colours.** The display adds light, so dark colours read as transparent. Placed frames dim to 35 % brightness of the same amber instead of turning darker.
 
 ## Next steps on real glasses
