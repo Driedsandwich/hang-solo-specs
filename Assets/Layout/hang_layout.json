@@ -1,0 +1,11 @@
+{
+  "schema": "hang-solo-layout/1",
+  "note": "One layout for a row of frames on one wall. An AI agent or a script can write this file; the Lens reads whatever layout is here. Units are centimetres.",
+  "gap_cm": 5,
+  "row_center": "eye_height",
+  "frames": [
+    { "id": "left",   "width_cm": 30, "height_cm": 40, "hanger_drop_cm": 4, "hangers": 1 },
+    { "id": "middle", "width_cm": 50, "height_cm": 40, "hanger_drop_cm": 5, "hangers": 2, "hanger_spacing_cm": 30 },
+    { "id": "right",  "width_cm": 30, "height_cm": 40, "hanger_drop_cm": 4, "hangers": 1 }
+  ]
+}

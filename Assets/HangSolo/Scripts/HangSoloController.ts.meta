@@ -1,0 +1,55 @@
+- !<AssetImportMetadata/1a49e4e1-a46f-45ca-b984-04be0be49fed>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 61736390-8b36-452b-8556-265420fa8ec3
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 61736390-8b36-452b-8556-265420fa8ec3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e52374bb-1ca2-4a45-b054-ad00e19cc698
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e52374bb-1ca2-4a45-b054-ad00e19cc698>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 0a6e5dd9-4137-4f7d-b245-66d1882e3e12
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    layoutAsset: false
+    markMaterial: false
+    wall: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - layoutAsset: !<reference.JsonAsset> 00000000-0000-0000-0000-000000000000
+      markMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      wall: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.JsonAsset layoutAsset {"hint":"The layout file: Assets/Layout/hang_layout.json"}'
+    - '// @input Asset.Material markMaterial {"hint":"Unlit, alpha-blended material cloned for every mark"}'
+    - '// @input SceneObject wall {"hint":"The stand-in wall (plane mesh, placed at runtime 1 m ahead of the start position)"}'
+    - '// @input SceneObject cameraObject {"hint":"The camera (head) object"}'
