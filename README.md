@@ -24,7 +24,7 @@ It was made for the Devpost hackathon "Learn AR with SPECS": planned with the De
 
 ### Preview controls
 
-In Interactive Preview, WASD moves, Q and E go down and up, and right-drag (or holding Shift) looks around; clicking acts as a pinch (these are the preview's standard controls). Drag a frame with the mouse to bring it to the wall.
+In Interactive Preview, WASD moves, Q and E go down and up, and right-drag (or holding Shift) looks around; clicking acts as a pinch (these are the preview's standard controls). To place a frame, drag it over the centre mark and the Lens snaps it from there (see "A snap a mouse can reach" under Design choices). The automated tests check this with LEAF's simulated hands.
 
 ## Change the layout: the AI-facing interface
 
