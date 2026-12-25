@@ -47,7 +47,7 @@ Assets/Layout/hang_layout.json
 }
 ```
 
-Nothing about the frames is hard-coded. An AI agent or a script can measure a wall and a set of frames, write a new layout, and the Lens builds the row from that file, as long as it passes the parser's checks (`hangers` must be 1 or 2, `hanger_spacing_cm` is required for 2, and `eye_height` is the only supported `row_center`). The row is centred on the wall at the wearer's eye height; nail height = eye-height line + height / 2 − hanger drop.
+Nothing about the frames is hard-coded. An AI agent or a script can measure a wall and a set of frames, write a new layout, and the Lens builds the row from that file, as long as it passes the parser's checks (for example, `hangers` must be 1 or 2, `hanger_spacing_cm` is required for 2, and `eye_height` is the only supported `row_center`). The row is centred on the wall at the wearer's eye height; nail height = eye-height line + height / 2 − hanger drop.
 
 For the current file the row is 120 cm wide, frame centres sit at −45, 0 and +45 cm, and there are 4 nails. Changing `gap_cm` to 10 (no code change) moves the first centre mark to −50 cm and widens the row to 130 cm. After editing the file, let Lens Studio sync (recompile) before restarting the preview.
 
